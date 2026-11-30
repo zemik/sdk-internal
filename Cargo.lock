@@ -6540,7 +6540,7 @@ dependencies = [
 [[package]]
 name = "ssh-cipher"
 version = "0.4.0-pre"
-source = "git+https://github.com/quexten/SSH.git?rev=a3b41cc4027c5d7ffdf2d2e960a9f4a506fafe02#a3b41cc4027c5d7ffdf2d2e960a9f4a506fafe02"
+source = "git+https://github.com/quexten/SSH.git?rev=4ebee35491208cb0b4a678af2f36357cb6309224#4ebee35491208cb0b4a678af2f36357cb6309224"
 dependencies = [
  "aead 0.6.1",
  "aes 0.9.3",
@@ -6557,7 +6557,7 @@ dependencies = [
 [[package]]
 name = "ssh-encoding"
 version = "0.4.0-rc.0"
-source = "git+https://github.com/quexten/SSH.git?rev=a3b41cc4027c5d7ffdf2d2e960a9f4a506fafe02#a3b41cc4027c5d7ffdf2d2e960a9f4a506fafe02"
+source = "git+https://github.com/quexten/SSH.git?rev=4ebee35491208cb0b4a678af2f36357cb6309224#4ebee35491208cb0b4a678af2f36357cb6309224"
 dependencies = [
  "base64ct",
  "crypto-bigint 0.7.11",
@@ -6570,7 +6570,7 @@ dependencies = [
 [[package]]
 name = "ssh-key"
 version = "0.7.0-rc.12"
-source = "git+https://github.com/quexten/SSH.git?rev=a3b41cc4027c5d7ffdf2d2e960a9f4a506fafe02#a3b41cc4027c5d7ffdf2d2e960a9f4a506fafe02"
+source = "git+https://github.com/quexten/SSH.git?rev=4ebee35491208cb0b4a678af2f36357cb6309224#4ebee35491208cb0b4a678af2f36357cb6309224"
 dependencies = [
  "bcrypt-pbkdf",
  "ctutils",

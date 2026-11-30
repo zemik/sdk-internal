@@ -226,9 +226,9 @@ verifpal = { version = "1.6.7", git = "https://github.com/symbolicsoft/verifpal"
 # All three crates must come from the same revision: it changes `Decode::decode` to take
 # `&mut Decoder<impl Reader>` instead of `&mut impl Reader`.
 [patch.crates-io]
-ssh-cipher = { git = "https://github.com/quexten/SSH.git", rev = "a3b41cc4027c5d7ffdf2d2e960a9f4a506fafe02" }
-ssh-encoding = { git = "https://github.com/quexten/SSH.git", rev = "a3b41cc4027c5d7ffdf2d2e960a9f4a506fafe02" }
-ssh-key = { git = "https://github.com/quexten/SSH.git", rev = "a3b41cc4027c5d7ffdf2d2e960a9f4a506fafe02" }
+ssh-cipher = { git = "https://github.com/quexten/SSH.git", rev = "4ebee35491208cb0b4a678af2f36357cb6309224" }
+ssh-encoding = { git = "https://github.com/quexten/SSH.git", rev = "4ebee35491208cb0b4a678af2f36357cb6309224" }
+ssh-key = { git = "https://github.com/quexten/SSH.git", rev = "4ebee35491208cb0b4a678af2f36357cb6309224" }
 
 # Turn on a small amount of optimisation in development mode. This might interfere when trying to use a debugger
 # if the compiler decides to optimize some code away, if that's the case, it can be set to 0 or commented out

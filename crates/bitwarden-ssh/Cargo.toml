@@ -40,16 +40,16 @@ rand = { workspace = true }
 rsa = { workspace = true }
 serde.workspace = true
 # ssh-cipher, ssh-encoding and ssh-key are redirected to a fork by `[patch.crates-io]` in the
-# workspace manifest, for the `mldsa-eddsa` composite key type.
+# workspace manifest, for the `unstable-mldsa-eddsa` composite key type.
 ssh-cipher = "0.4.0-pre"
 ssh-key = { version = "0.7.0-rc.12", features = [
     "ed25519",
     "encryption",
-    "mldsa-eddsa",
     "p256",
     "p384",
     "p521",
     "rsa",
+    "unstable-mldsa-eddsa",
 ], default-features = false }
 thiserror = { workspace = true }
 tsify = { workspace = true, optional = true }
